@@ -1,0 +1,6 @@
+
+DTO 구성
+
+private Strting id;
+private String name
+private int age;
